@@ -74,3 +74,10 @@
 - [ ] Weapon Stations: 5 points (two on each wing and one under the fuselage)
   #### Main armed configurations
   ![](http://www.aereo.jor.br/wp-content/uploads//2013/04/A-29-Super-Tucano-principais-configura%C3%A7%C3%B5es-armadas-recorte-de-imagem-Embraer.jpg)
+***
+#### Aircraft schemes
+
+[![](https://www.dropbox.com/s/uxec5qko0ihbsf5/Embraer-Super-Tucano.jpg?raw=1)](https://www.dropbox.com/s/sgpiemot8gx921q/Embraer-Super-Tucano-photo-render-10000.jpg?raw=1)
+
+[![](https://www.dropbox.com/s/pgpv2lxyyj3o6il/embraeremb314supertucan.jpg?raw=1)](https://www.dropbox.com/s/0znijyaro9c5wqi/embraeremb314supertucan-photo-render-10000.jpg?raw=1)
+
