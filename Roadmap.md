@@ -1,6 +1,6 @@
 ![At-29B](http://www2.fab.mil.br/eda/images/conteudo/aeronaves/artigo/a29_vld.png)
 ***
-### Roat to next release
+### Roadmap to the next release
 
 #### Lights
 - [ ] Strobe light
@@ -35,6 +35,42 @@
 - [ ] GPS map
 - [ ] HUD glass plate
 
-    ##### Cockpit instruments layout:
-    ![](https://i0.wp.com/www.cavok.com.br/blog/wp-content/uploads/2010/04/super_tucano_cockpit.jpg?fit=389%2C480)
-    ![](https://flyawaysimulation.com/images/downloadshots/24093-tim-conrad-a-29b-updatedzip-2-fsx-2015-09-26-21-23-27-30.jpg)
+   ##### Cockpit instruments layout:
+   ![](https://i0.wp.com/www.cavok.com.br/blog/wp-content/uploads/2010/04/super_tucano_cockpit.jpg?fit=389%2C480)
+   ![](https://flyawaysimulation.com/images/downloadshots/24093-tim-conrad-a-29b-updatedzip-2-fsx-2015-09-26-21-23-27-30.jpg)
+***
+#### Systems
+- [ ] Fuel system
+- [ ] Extra tanks fuel system
+- [ ] Eject extra fuel tanks in flight
+- [ ] OBOGS (On-board oxygen generator system)
+- [ ] M3AR Series 6000 V / UHF Radio (secure data transmission and data reception system)
+- [ ] FLIR Star SAFIRE III or BRITE Star DP (electro-optical and infrared vision sensor at the front)
+- [ ] NVG ANVIS-9 (Night vision goggles)
+- [ ] CCIP / CCRP / CCIL / DTOS (computerized attack modes)
+- [ ] HMD (display system installed on the helmet) (optional)
+- [ ] Laser Range Finder (optional)
+- [ ] MAWS (missile approach warning system) (optional)
+- [ ] RWR (radar alert receiver) (optional)
+- [ ] Chaff & flare (self-defense dispenser system) (optional)
+- [ ] Virtual training system for armaments and sensors
+- [ ] TOSS (training system and operational support)
+- [ ] Digital video camera and recorder
+- [ ] Stormscope WX-1000E (Weather Mapping System)
+- [ ] INS / GPS (integrated navigation system)
+- [ ] Automatic pilot
+- [ ] Ejection seat Martin-Baker Mk 10LCX zero / zero
+- [ ] Diving brake
+- [ ] Air conditioning
+- [ ] Searchlight
+***
+#### Weapons
+- [ ] Machine guns: 2 × FN Herstal M3P 12.7 mm (.50 in., Each with two hundred and fifty shots, installed internally on the wings)
+- [ ] Cannons: 1 × 20 GIAT M20A1 cannon pod (under the fuselage)
+- [ ] Rockets: 4x 70mm LM-70/19 rocket launcher pods or 70mm LAU-68 rocket launcher pods
+- [ ] Pumps: Mk 81; BAFG-120; Mk 82 or M117 (general use); BLG-252 (grenade launcher); Lizard or Griffin (laser guided); JDAM (direct attack joint ammunition); SDB (small diameter pumps); Paveway II (guided by laser / GPS)
+- [ ] Air-to-air missiles: 2 × AIM-9L; MAA-1 (homologated), Python 3 or Python 4
+- [ ] Air-to-surface missiles: 2 × AGM-65; 4 × AGM-114
+- [ ] Weapon Stations: 5 points (two on each wing and one under the fuselage)
+  #### Main armed configurations
+  ![](http://www.aereo.jor.br/wp-content/uploads//2013/04/A-29-Super-Tucano-principais-configura%C3%A7%C3%B5es-armadas-recorte-de-imagem-Embraer.jpg)
