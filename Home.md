@@ -192,7 +192,7 @@ Indonesian Air Force placed an order for a second batch of eight A-29 Super Tuca
 
 Indonesian Air Force
 
-![An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar Airfield, Afghanistan. The A-29 is the premier fighter platform for the Afghan Air Force’s fight against anti-government insurgents and for providing close air attack support to troops on the ground. U.S. Air Force photo by Staff Sgt. Alexander W. Riedel – defensemedianetwork.com](img/17.jpg)
+![An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar Airfield, Afghanistan. The A-29 is the premier fighter platform for the Afghan Air Force’s fight against anti-government insurgents and for providing close air attack support to troops on the ground. U.S. Air Force photo by Staff Sgt. Alexander W. Riedel – defensemedianetwork.com](img/18.jpg)
 
 An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar Airfield, Afghanistan. The A-29 is the premier fighter platform for the Afghan Air Force’s fight against anti-government insurgents and for providing close air attack support to troops on the ground. U.S. Air Force photo by Staff Sgt. Alexander W. Riedel – defensemedianetwork.com
 
@@ -202,7 +202,7 @@ An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar
 
 Single-seater for attack and armed reconnaissance (on interdiction tasks), attack and cover (on close air support tasks), able to intercept and destroy low-performance aircraft, incorporates an additional fuel tank (+ 400 liters)
 
-![](img/18.jpg)
+![](img/19.jpg)
 
 Single-seater  – Image: from the net
 
@@ -210,7 +210,7 @@ Single-seater  – Image: from the net
 
 Twin-seater for the same tasks as the single-seat version, also used in training and advanced aerial control (on monitoring tasks)
 
-![Twin-seater – Image: from the net](img/19.jpg)
+![Twin-seater – Image: from the net](img/20.jpg)
 
 Twin-seater – Image: from the net
 
@@ -218,25 +218,25 @@ Source [wikiwand.com](wikiwand.com)
 
 #### Cockpit
 
-![](img/20.jpg)
+![](img/21.jpg)
 
 The all-glass cockpit is fully night vision goggle compatible. Brazilian AF ALX aircraft are equipped with avionics systems from Elbit Systems of Haifa, Israel, including a head-up display (HUD), advanced mission computer, navigation system and two 6in x 8in colour liquid crystal multi-function displays.
 
 “The pilot is protected with Kevlar armour.”
 
-![](img/21.jpg)
+![](img/22.jpg)
 
 The head-up display with 24° field of view and the advanced weapon delivery system are integrated through a MIL-STD-1553B data bus. The pilot is provided with a hands-on throttle and stick (HOTAS) control.
 
 The pilot is protected with Kevlar armour and provided with a zero/zero ejection seat. The clamshell canopy, hinged at the front and rear and electrically activated, is fitted with a de-icing system and features a windshield capable of withstanding, at 300kt, the impact of a 4lb bird. A Northrop Grumman onboard oxygen generation system (OBOGS) is installed.
 
-![](img/22.jpg)
-
 ![](img/23.jpg)
 
 ![](img/24.jpg)
 
-![Embraer A29B Super Tucano Fotos: Henrique Matte](img/25.jpg)
+![](img/25.jpg)
+
+![Embraer A29B Super Tucano Fotos: Henrique Matte](img/26.jpg)
 
 Embraer A29B Super Tucano Fotos: [Henrique Matte](mailto:hsmatte@yahoo.com.br)
 
@@ -252,7 +252,7 @@ The aircraft has five hardpoints for carrying weapons, and is capable of carryin
 
 #### Wing-mounted 12.7mm machine guns
 
-![Super Tucano FN Herstal M3P – wikimedia.org](img/26.jpg)
+![Super Tucano FN Herstal M3P – wikimedia.org](img/27.jpg)
 
 Super Tucano FN Herstal M3P – wikimedia.org
 
@@ -273,7 +273,7 @@ Features unique to the FN® M3P are the 28V electrical interfaces that allow rem
 
 #### 12.7 mm (0.50 in) FN Herstal HMP for M3P machine gun under each wing
 
-![](img/27.png)
+![](img/28.png)
 
 FN has developed a broad spectrum of machine gun pods designed for rotary-wing and subsonic fixed-wing combat aircraft capable of carrying the FN® M3P .50-caliber machine gun and multiple 2.75″ air-to-ground rockets with the FN® RMP variant. FN Pod Systems provide war fighters with a significant firepower advantage in every operational engagement and are in use by a number of NATO nations on both subsonic fixed and rotary-wing combat aircraft.
 
@@ -290,11 +290,11 @@ FN has developed a broad spectrum of machine gun pods designed for rotary-wing a
 
 #### 1 x 20 mm (0.79 in) 650 rounds per minute GIAT M20A1 cannon below the fuselage
 
-![](img/28.jpg)
+![](img/29.jpg)
 
 #### MAA-1 Piranha short-range infrared guided air-to-air missile
 
-![](img/29.jpg)
+![](img/30.jpg)
 
 The MAA-1 Piranha is the first air-to-air missile developed by Brazil for its Air Force and Navy replacing the AIM-9 Sidewinder missile. Its development began in the middle 1990s, the original project was released in the late 1970s, and achieved some degree of operational capability in September 2002. It has been assumed that the missile achieved initial operational capability in 2003 coinciding with the last test campaign. The MAA-1 project has been handled by many Brazilian companies since its inception in the 1970s but finally was Mectron in the 1990s who developed the MAA-1 missile weapon system.
 
@@ -314,11 +314,11 @@ Weight
 
 Source deagel.com
 
-![](img/30.jpg)
+![](img/31.jpg)
 
 #### AIM-9L Sidewinder
 
-![](img/31.jpg)
+![](img/32.jpg)
 
 In 1971, the USAF and U.S. Navy agreed to jointly develop the AIM-9L, a vastly improved Sidewinder based on the AIM-9H. Major development goals were ALASCA (All-Aspect Capability) and effective use against violently manoeuvering and high-speed targets at all ranges. The AIM-9L had new long-span pointed double-delta canards, a modified MK 36 solid-fuel rocket motor (MODs 8 through 11), and a new AN/DSQ-29 solid-state guidance and control section. Additional improvements include a completely new Argon-cooled Indium Antimonide (InSb) seeker, a DSU-15/B AOTD (Active Optical Target Detector) laser proximity fuze, and an improved 9.4 kg (20.8 lb) WDU-17/B annular blast-fragmentation warhead. All AIM-9L features resulted in a vastly improved missile which could acquire targets at all aspects, and had a much improved tracking, manoeuvering, terminal homing, and killing performance. Production started in 1978, and more than 16000 AIM-9Ls have been built by Philco-Ford, Raytheon, BGT (Germany), and Mitsubishi (Japan). The AIM-9L was used very successfully by the Royal Navy in the Falklands War during 1982.
 
@@ -326,14 +326,14 @@ Source designation-systems.net
 
 #### AGM-65 Maverick
 
-![AGM-65 Maverick  is an air-to-ground tactical missile (AGM) designed for close air support](img/32.jpg)
+![AGM-65 Maverick  is an air-to-ground tactical missile (AGM) designed for close air support](img/33.jpg)
 
 AGM-65 Maverick  is an air-to-ground tactical missile (AGM) designed for close air support
 
 #### Delilah AL icruise missile
 
 
-![Delilah AL is a cruise missile developed in Israel by Israel Military Industries (IMI). The missile is designed to target moving and re-locatable targets with a CEP of 1 metre](img/33.jpg)
+![Delilah AL is a cruise missile developed in Israel by Israel Military Industries (IMI). The missile is designed to target moving and re-locatable targets with a CEP of 1 metre](img/34.jpg)
 
 Delilah AL is a cruise missile developed in Israel by Israel Military Industries (IMI). The missile is designed to target moving and re-locatable targets with a CEP of 1 metre
 
@@ -354,19 +354,19 @@ Delilah AL is a cruise missile developed in Israel by Israel Military Industries
 
 #### 2.75 in rocket pods
 
-![2.75 in rocket pods for 7 rockets](img/34.jpg)
+![2.75 in rocket pods for 7 rockets](img/35.jpg)
 
 2.75 in rocket pods for 7 rockets
 
-![](img/35.jpg)
+![](img/36.jpg)
 
 #### Dillon Aero M134 Minigun pod
 
-![dillonaero.com](img/36.jpg)
+![dillonaero.com](img/37.jpg)
 
 The Dillon Aero Gun Pod is a self-contained M134D-H weapon system that mounts to either fixed-wing or rotary-wing aircraft. It utilizes 7.62x51mm NATO ammunition with M13 links, with a 3,000-round magazine capacity and a rate of fire of 3,000 rounds per minute.
 
-![dillonaero.com](img/37.jpg)
+![dillonaero.com](img/38.jpg)
 
 Self-contained system
 –   Dillon M134D-H Minigun
@@ -400,15 +400,15 @@ Source dillonaero.com
 
 #### GBU-12 Paveway II
 
-![](img/38.jpg)
+![](img/39.jpg)
 
 The two seat AT-29 is fitted with a forward-looking infrared AN/AAQ-22 SAFIRE turret on the underside of the fuselage. The SAFIRE thermal imaging system supplied by FLIR Systems is for targeting, navigation and target tracking. The system allows the aircraft to carry out night surveillance and attack missions.
 
-![](img/39.jpg)
+![](img/40.jpg)
 
 #### AN/AAQ-22 SAFIRE turret
 
-![](img/40.jpg)
+![](img/41-1.jpg)![](img/41.jpg)
 
 ##### Star SAFIRE II Features
 - High-performance, long range imaging
@@ -428,7 +428,7 @@ The two seat AT-29 is fitted with a forward-looking infrared AN/AAQ-22 SAFIRE tu
 - Star SAFIRE II’s dynamic target Autotracker follows maneuvering targets from moving aircraft, decreasing operator workload
 - With over 3,000 SAFIRE systems installed on over 60 aircraft types around the world, the Star SAFIRE II is a solid performer in the definitive lineage of infrared imagers
 
-![](img/41.jpg)
+![](img/42.jpg)
 
 In July 2012, Embraer and Boeing signed a cooperation agreement to add new weapons integration capacity on the A-29 Super Tucano to satisfy the requirements of the US Air Force LAS programme.
 
@@ -438,7 +438,7 @@ The aircraft is equipped with an advanced laser inertial navigation and attack s
 
 #### PT6A-68A/3 turboprop engines
 
-![](img/42.jpg)
+![](img/43.jpg)
 
 “The Super Tucano has five hardpoints for carrying weapons.”
 
@@ -446,7 +446,7 @@ The EMB-314 Super Tucano is powered by a PT6A-68A turboprop engine, developing 9
 
 #### PT6A-68A/3 turboprop engine
 
-![](img/43.jpg)
+![](img/44.jpg)
 
 ||Thermodynamic Power Class* (ESHP***) | Mechanical Power Class* (SHP) | Propeller Speed (Max. RPM) | Height** (Inches) | Width** (Inches) | Length** (Inches)
 |-|-|-|-|-|-|-|
@@ -464,13 +464,13 @@ The fuel capacity is 695l, which gives a range of over 1,500km and endurance of 
 
 #### Performance
 
-![Embraer](img/44.png)
+![Embraer](img/45.png)
 
 Embraer
 
 The EMB-314 can fly at the rate of 24m per second. The maximum and cruise speed of the aircraft are 530km per hour and 593km per hour, respectively. The range and service ceiling of the Super Tucano are 4,820km and 10,670m respectively. Its maximum endurance is six hours and 30 minutes. The aircraft weighs around 3,020kg and its maximum take-off weight is 5,200kg.
 
-![airrecognition.com](img/45.png)
+![airrecognition.com](img/46.png)
 
 [airrecognition.com](airrecognition.com)
 
