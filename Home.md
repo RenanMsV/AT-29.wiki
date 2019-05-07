@@ -2,7 +2,7 @@ Welcome to the AT-29 wiki!
 
 The text below was taken from [Thai Military and Asian Region](https://thaimilitaryandasianregion.wordpress.com/2015/11/08/embraer-emb-314a-29-super-tucano-brazil/), they have all credits.
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/emb-314-pic-courtesy-of-fab.jpg?w=440)
+![](img/0.jpg)
 
 #### Embraer EMB 314/A-29 Super Tucano – Brazil
 
@@ -13,7 +13,7 @@ The main missions of the aircraft, in addition to basic and advanced pilot train
 The flight envelope of the aircraft is +7g and -3.5g. The aircraft’s small size, small visual and radar signatures, together with high speed and agility give the aircraft high survivability. Additional survivability features include armour protection and critical systems redundancy.
 
 #### EMB-312 Tucano trainer aircraft
-![EMB-312 Tucano – Image courtesy of Mário Monte](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/1l-image.jpg)
+![EMB-312 Tucano – Image courtesy of Mário Monte](img/1.jpg)
 
 EMB-312 Tucano – Image courtesy of Mário Monte
 
@@ -21,7 +21,7 @@ By the mid-1970s, the FAB was again casting about for a new trainer. At the time
 
 These designs were not what the FAB was thinking about, and so in the summer of 1977 the MdA issued another requirement, this time for a turboprop trainer and light attack aircraft. EMBRAER updated the EMB-311 into a trainer / light attack aircraft designated the “EMB-312”; it still wasn’t quite what was wanted, but it seemed on the right track, so in early 1978 EMBRAER engineers reworked the design further to conform to FAB desires. In September 1978 EMBRAER was authorized to begin full development, with work on four prototypes — two flight prototypes and two static-test prototypes — beginning in 1979.
 
-![EMB-312G1 prototype – wikiwand.com](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/emb-312h_pt-ztw.jpg?w=686&h=446)
+![EMB-312G1 prototype – wikiwand.com](img/2.jpg)
 
 EMB-312G1 prototype – wikiwand.com
 
@@ -37,7 +37,7 @@ As it emerged, the Tucano was a low-wing monoplane of all-metal construction, wi
 
 #### Pratt & Whitney Canada PT6A-25C turboprop engine
 
-![750hp (560kW) Pratt & Whitney PT6A-25C turboprop engine ](https://thaimilitaryandasianregion.files.wordpress.com/2016/02/pt6a-overhaul.jpg?w=625&h=250)
+![750hp (560kW) Pratt & Whitney PT6A-25C turboprop engine ](img/3.jpg)
 
 750hp (560kW) Pratt & Whitney PT6A-25C turboprop engine
 
@@ -55,7 +55,7 @@ Source [pwc.ca](http://www.pwc.ca/en/engines/pt6a)
 
 All flight surfaces were unswept, but with tapered planforms. Flight control layout was conventional, with a one-piece slotted flap inboard on each wing plus an aileron outboard, with rudder and elevators on the tail assembly. Primary flight controls were manual, except for electrically actuated flaps. Trim tabs were fitted, as was a tailfin fillet extension, presumably to compensate for the Tucano’s long and high canopy. All landing gear had single wheels and were hydraulically retractable, with the steerable nose gear retracting backwards, while the main gear hinged from the wings to retract towards the fuselage.
 
-![Close view of the Embraer EMB 312 Tucano’s cockpit. Image courtesy of Guillaume Paumier](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/5l-image.jpg)
+![Close view of the Embraer EMB 312 Tucano’s cockpit. Image courtesy of Guillaume Paumier](img/4.jpg)
 
 Close view of the Embraer EMB 312 Tucano’s cockpit. Image courtesy of Guillaume Paumier
 
@@ -95,7 +95,7 @@ The crew sat in tandem on Martin-Baker BR8LC zero-zero (zero altitude, zero spee
 - Miniature detonating cord: No
 - Interseat sequencing system: No
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/8.png?w=291&h=495)
+![](img/5.png)
 
 Source [martin-baker.com](martin-baker.com)
 
@@ -114,13 +114,13 @@ The Tucano proved popular in the export market, particularly with other Latin Am
 - Peru bought 20 Tucanos in 1986, replacing Cessna T-37s, with deliveries in 1987. They were put to intensive use in the war against drugs and destroyed over a dozen drug-running aircraft. Ten more Tucanos were purchased in 1991 to support the effort, and also fought in a border clash with Ecuador in 1995. Peruvian Tucanos are now mostly focused on the training mission.
 - Venezuela obtained 31 Tucanos in 1986, replacing the Hunting Jet Provost. The Tucanos saw limited action in several coup attempts in the early 1990s.
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/screenshotatuploadcc_1508687670168.png)
+![](img/6.png)
 
 #### Shorts Tucano T.1 / French EMB-312F
 
 In the early 1980s, the British Royal Air Force (RAF) was after a replacement for the aging Hunting Jet Provost trainer. A number of firms competed for the contract, with EMBRAER teaming up with Shorts of the UK to offer a Tucano derivative. The Tucano won the competition in May 1985.
 
-![RAF Short Tucano T1, in display colours for 2008 – wikiwand.com](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/800px-short_tucano_t1_zf210_flying_arp.jpg?w=625&h=445)
+![RAF Short Tucano T1, in display colours for 2008 – wikiwand.com](img/7.jpg)
 
 RAF Short Tucano T1, in display colours for 2008 – wikiwand.com
 
@@ -128,23 +128,23 @@ Shorts was to perform license construction at a plant in Belfast, Northern Irela
 
 #### Garrett TPE331-12B turboprop
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/webhoneywell_tpe331.jpg?w=625&h=497)
+![](img/8.jpg)
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/screenshotatuploadcc_1508714222982.png?w=625&h=135)
+![](img/9.png)
 
-![RAF Short Tucano T1 – igor113.livejournal.com](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/1062285_original.jpg?w=625&h=416)
+![RAF Short Tucano T1 – igor113.livejournal.com](img/10.jpg)
 
 RAF Short Tucano T1 – igor113.livejournal.com
 
 The first Shorts-built “Tucano Trainer Mark 1 (T.1)” performed its initial flight on 30 December 1986, with the first machine for evaluation delivered on 26 June 1987. Initial service delivery to the RAF was on 16 June 1988, with 131 Tucano T.1s being delivered up to final delivery in early 1993. They are used for primary training and apparently rarely, if ever, carry armament. The RAF is planning to replace them with the [Raytheon T-6C Texan II](https://thaimilitaryandasianregion.wordpress.com/2015/11/06/at-6b-light-attack-aircraft-trainer-united-states-of-america/).
 
-![RAF Short Tucano T1](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/800px-zf317-tucano-1449.jpg?w=625&h=352)
+![RAF Short Tucano T1](img/11.jpg)
 
 RAF Short Tucano T1
 
 Somewhat surprisingly, the terms of the deal between EMBRAER and Shorts allowed Shorts to sell Tucanos on the export market — EMBRAER officials no doubt felt that being handed the royalties was good enough. Twelve Shorts Tucano “T.51s” were sold to Kenya in 1988, replacing the BAC Strikemaster, being delivered in 1990; 16 “T.52s” were sold to Kuwait in 1989, though due to the first Gulf War, they weren’t delivered until 1995. Both the T.51 and T.52 were combat-capable, though they were employed as trainers.
 
-![French Air Force Embraer EMB 312 Tucano – AirExpo Muret 2007 – wikimedia.org](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/800px-embraer_emb_312_tucano_-_airexpo_muret_2007_0142_2007-05-12.jpg?w=625&h=419)
+![French Air Force Embraer EMB 312 Tucano – AirExpo Muret 2007 – wikimedia.org](img/12.jpg)
 
 French Air Force Embraer EMB 312 Tucano – AirExpo Muret 2007 – wikimedia.org
 
@@ -156,13 +156,13 @@ In 1995, Embraer was awarded a contract to develop a variant of the Super Tucano
 
 In August 2001, the Brazilian Air Force awarded Embraer a contract for 76 Super Tucano / ALX aircraft with options for a further 23. 51 of these aircraft are two seater versions, designated AT-29, which are stationed at the Natal Air Force Base and replace the AT-26 Xavante advanced jet trainers which are approaching the end of their operational lives. The remaining 25 aircraft are the single seat A-29 ALX version.
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/00e134e89fc8581d5f581b4be7764e60.jpg?w=625)
+![](img/13.jpg)
 
 The first aircraft was delivered in December 2003. By September 2007, 50 aircraft had entered service. The 99th, and last A-29 aircraft was delivered in June 2012.
 
 “The main missions of the EMB-314, in addition to basic and advanced pilot training, are border patrol and counter-insurgency operations.”
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/embraer-super-tucano.jpg?w=682&h=396)
+![](img/14.jpg)
 
 #### EMB-314 Super Tucano orders and deliveries
 
@@ -176,7 +176,7 @@ In February 2005, Venezuela selected the EMB-314 Super Tucano. 12 aircraft were 
 
 In December 2005, the Columbian Air Force placed a contract for 25 Super Tucano aircraft. The first five were delivered in December 2006. Deliveries concluded in August 2008. The aircraft are used for border patrol and internal security. Elbit Systems was contracted to supply the avionics suite.
 
-![Colombian Air Force](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/air_emb-314_drakos_colombia_lg.jpg?w=690&h=460)
+![Colombian Air Force](img/15.jpg)
 
 Colombian Air Force
 
@@ -188,11 +188,11 @@ Embraer signed a contract with the Indonesian Ministry of Defence in November 20
 
 Indonesian Air Force placed an order for a second batch of eight A-29 Super Tucano aircraft and a flight simulator in July 2012. Deliveries are expected to begin in 2014.
 
-![Indonesian Air Force](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/emb314_01.jpg?w=686&h=457)
+![Indonesian Air Force](img/16.jpg)
 
 Indonesian Air Force
 
-![An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar Airfield, Afghanistan. The A-29 is the premier fighter platform for the Afghan Air Force’s fight against anti-government insurgents and for providing close air attack support to troops on the ground. U.S. Air Force photo by Staff Sgt. Alexander W. Riedel – defensemedianetwork.com](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/a-29-afghanistan.jpg?w=625&h=351)
+![An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar Airfield, Afghanistan. The A-29 is the premier fighter platform for the Afghan Air Force’s fight against anti-government insurgents and for providing close air attack support to troops on the ground. U.S. Air Force photo by Staff Sgt. Alexander W. Riedel – defensemedianetwork.com](img/17.jpg)
 
 An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar Airfield, Afghanistan. The A-29 is the premier fighter platform for the Afghan Air Force’s fight against anti-government insurgents and for providing close air attack support to troops on the ground. U.S. Air Force photo by Staff Sgt. Alexander W. Riedel – defensemedianetwork.com
 
@@ -202,7 +202,7 @@ An Afghan A-29 pilot readies his aircraft for flight Sept. 10, 2017, at Kandahar
 
 Single-seater for attack and armed reconnaissance (on interdiction tasks), attack and cover (on close air support tasks), able to intercept and destroy low-performance aircraft, incorporates an additional fuel tank (+ 400 liters)
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/1438471_-_main.jpg?w=679&h=382)
+![](img/18.jpg)
 
 Single-seater  – Image: from the net
 
@@ -210,7 +210,7 @@ Single-seater  – Image: from the net
 
 Twin-seater for the same tasks as the single-seat version, also used in training and advanced aerial control (on monitoring tasks)
 
-![Twin-seater – Image: from the net](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/super_tucano_brazil.jpg?w=624)
+![Twin-seater – Image: from the net](img/19.jpg)
 
 Twin-seater – Image: from the net
 
@@ -218,25 +218,25 @@ Source [wikiwand.com](wikiwand.com)
 
 #### Cockpit
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/98768.jpg)
+![](img/20.jpg)
 
 The all-glass cockpit is fully night vision goggle compatible. Brazilian AF ALX aircraft are equipped with avionics systems from Elbit Systems of Haifa, Israel, including a head-up display (HUD), advanced mission computer, navigation system and two 6in x 8in colour liquid crystal multi-function displays.
 
 “The pilot is protected with Kevlar armour.”
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/a-29_16.jpg?w=625&h=469)
+![](img/21.jpg)
 
 The head-up display with 24° field of view and the advanced weapon delivery system are integrated through a MIL-STD-1553B data bus. The pilot is provided with a hands-on throttle and stick (HOTAS) control.
 
 The pilot is protected with Kevlar armour and provided with a zero/zero ejection seat. The clamshell canopy, hinged at the front and rear and electrically activated, is fitted with a de-icing system and features a windshield capable of withstanding, at 300kt, the impact of a 4lb bird. A Northrop Grumman onboard oxygen generation system (OBOGS) is installed.
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/walk-049-06.jpg?w=625&h=471)
+![](img/22.jpg)
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/walk-049-07.jpg?w=625&h=471)
+![](img/23.jpg)
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/walk-049-01.jpg?w=625&h=471)
+![](img/24.jpg)
 
-![Embraer A29B Super Tucano Fotos: Henrique Matte](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/walk-049-02.jpg?w=625&h=471)
+![Embraer A29B Super Tucano Fotos: Henrique Matte](img/25.jpg)
 
 Embraer A29B Super Tucano Fotos: [Henrique Matte](mailto:hsmatte@yahoo.com.br)
 
@@ -252,7 +252,7 @@ The aircraft has five hardpoints for carrying weapons, and is capable of carryin
 
 #### Wing-mounted 12.7mm machine guns
 
-![Super Tucano FN Herstal M3P – wikimedia.org](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/super_tucano_fn_herstal_m3p.jpg?w=687&h=515)
+![Super Tucano FN Herstal M3P – wikimedia.org](img/26.jpg)
 
 Super Tucano FN Herstal M3P – wikimedia.org
 
@@ -270,10 +270,10 @@ Features unique to the FN® M3P are the 28V electrical interfaces that allow rem
 - OVERALL HEIGHT: 7”
 - TWIST RATE: 1:15” RH
 - Source fnamerica.com
- 
+
 #### 12.7 mm (0.50 in) FN Herstal HMP for M3P machine gun under each wing
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/hmp400_lc_3_4g.png?w=676&h=427)
+![](img/27.png)
 
 FN has developed a broad spectrum of machine gun pods designed for rotary-wing and subsonic fixed-wing combat aircraft capable of carrying the FN® M3P .50-caliber machine gun and multiple 2.75″ air-to-ground rockets with the FN® RMP variant. FN Pod Systems provide war fighters with a significant firepower advantage in every operational engagement and are in use by a number of NATO nations on both subsonic fixed and rotary-wing combat aircraft.
 
@@ -290,11 +290,11 @@ FN has developed a broad spectrum of machine gun pods designed for rotary-wing a
 
 #### 1 x 20 mm (0.79 in) 650 rounds per minute GIAT M20A1 cannon below the fuselage
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/10/800px-nexter_nc621.jpg?w=625&h=469)
+![](img/28.jpg)
 
 #### MAA-1 Piranha short-range infrared guided air-to-air missile
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/c4156b95f.jpg?w=625)
+![](img/29.jpg)
 
 The MAA-1 Piranha is the first air-to-air missile developed by Brazil for its Air Force and Navy replacing the AIM-9 Sidewinder missile. Its development began in the middle 1990s, the original project was released in the late 1970s, and achieved some degree of operational capability in September 2002. It has been assumed that the missile achieved initial operational capability in 2003 coinciding with the last test campaign. The MAA-1 project has been handled by many Brazilian companies since its inception in the 1970s but finally was Mectron in the 1990s who developed the MAA-1 missile weapon system.
 
@@ -314,11 +314,11 @@ Weight
 
 Source deagel.com
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/935.jpg?w=691&h=432)
+![](img/30.jpg)
 
 #### AIM-9L Sidewinder
 
-![](https://i0.wp.com/wartools.ru/images/objects/avia/m-2347_aim-9.jpg)
+![](img/31.jpg)
 
 In 1971, the USAF and U.S. Navy agreed to jointly develop the AIM-9L, a vastly improved Sidewinder based on the AIM-9H. Major development goals were ALASCA (All-Aspect Capability) and effective use against violently manoeuvering and high-speed targets at all ranges. The AIM-9L had new long-span pointed double-delta canards, a modified MK 36 solid-fuel rocket motor (MODs 8 through 11), and a new AN/DSQ-29 solid-state guidance and control section. Additional improvements include a completely new Argon-cooled Indium Antimonide (InSb) seeker, a DSU-15/B AOTD (Active Optical Target Detector) laser proximity fuze, and an improved 9.4 kg (20.8 lb) WDU-17/B annular blast-fragmentation warhead. All AIM-9L features resulted in a vastly improved missile which could acquire targets at all aspects, and had a much improved tracking, manoeuvering, terminal homing, and killing performance. Production started in 1978, and more than 16000 AIM-9Ls have been built by Philco-Ford, Raytheon, BGT (Germany), and Mitsubishi (Japan). The AIM-9L was used very successfully by the Royal Navy in the Falklands War during 1982.
 
@@ -326,14 +326,14 @@ Source designation-systems.net
 
 #### AGM-65 Maverick
 
-![AGM-65 Maverick  is an air-to-ground tactical missile (AGM) designed for close air support](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/agm65baf_02b7561800-3993-43a6-af3c-e25e84b4a3e5larger.jpg)
+![AGM-65 Maverick  is an air-to-ground tactical missile (AGM) designed for close air support](img/32.jpg)
 
 AGM-65 Maverick  is an air-to-ground tactical missile (AGM) designed for close air support
 
 #### Delilah AL icruise missile
 
 
-![Delilah AL is a cruise missile developed in Israel by Israel Military Industries (IMI). The missile is designed to target moving and re-locatable targets with a CEP of 1 metre](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/33860.jpg)
+![Delilah AL is a cruise missile developed in Israel by Israel Military Industries (IMI). The missile is designed to target moving and re-locatable targets with a CEP of 1 metre](img/33.jpg)
 
 Delilah AL is a cruise missile developed in Israel by Israel Military Industries (IMI). The missile is designed to target moving and re-locatable targets with a CEP of 1 metre
 
@@ -354,19 +354,19 @@ Delilah AL is a cruise missile developed in Israel by Israel Military Industries
 
 #### 2.75 in rocket pods
 
-![2.75 in rocket pods for 7 rockets](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/lau-131-fig-361.jpg)
+![2.75 in rocket pods for 7 rockets](img/34.jpg)
 
 2.75 in rocket pods for 7 rockets
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/maxresdefault13.jpg?w=625&h=352)
+![](img/35.jpg)
 
 #### Dillon Aero M134 Minigun pod
 
-![dillonaero.com](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/dsc_5084.jpg?w=625&h=326)
+![dillonaero.com](img/36.jpg)
 
 The Dillon Aero Gun Pod is a self-contained M134D-H weapon system that mounts to either fixed-wing or rotary-wing aircraft. It utilizes 7.62x51mm NATO ammunition with M13 links, with a 3,000-round magazine capacity and a rate of fire of 3,000 rounds per minute.
 
-![dillonaero.com](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/side-profile-translucent-w-blue-backdrop.jpg?w=625&h=326)
+![dillonaero.com](img/37.jpg)
 
 Self-contained system
 –   Dillon M134D-H Minigun
@@ -400,15 +400,15 @@ Source dillonaero.com
 
 #### GBU-12 Paveway II
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/17681.jpg?w=682&h=436)
+![](img/38.jpg)
 
 The two seat AT-29 is fitted with a forward-looking infrared AN/AAQ-22 SAFIRE turret on the underside of the fuselage. The SAFIRE thermal imaging system supplied by FLIR Systems is for targeting, navigation and target tracking. The system allows the aircraft to carry out night surveillance and attack missions.
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/1000wq95-10.jpg?w=625&h=416)
+![](img/39.jpg)
 
 #### AN/AAQ-22 SAFIRE turret
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/p29flir.jpg?w=353&h=264)![](https://thaimilitaryandasianregion.files.wordpress.com/2017/10/flir-star-safire-ii-product-image.jpg?w=264&h=264&crop=1)
+![](img/40.jpg)
 
 ##### Star SAFIRE II Features
 - High-performance, long range imaging
@@ -428,7 +428,7 @@ The two seat AT-29 is fitted with a forward-looking infrared AN/AAQ-22 SAFIRE tu
 - Star SAFIRE II’s dynamic target Autotracker follows maneuvering targets from moving aircraft, decreasing operator workload
 - With over 3,000 SAFIRE systems installed on over 60 aircraft types around the world, the Star SAFIRE II is a solid performer in the definitive lineage of infrared imagers
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/p29safire.jpg?w=625)
+![](img/41.jpg)
 
 In July 2012, Embraer and Boeing signed a cooperation agreement to add new weapons integration capacity on the A-29 Super Tucano to satisfy the requirements of the US Air Force LAS programme.
 
@@ -438,7 +438,7 @@ The aircraft is equipped with an advanced laser inertial navigation and attack s
 
 #### PT6A-68A/3 turboprop engines
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/maxresdefault-21.jpg?w=625&h=352)
+![](img/42.jpg)
 
 “The Super Tucano has five hardpoints for carrying weapons.”
 
@@ -446,7 +446,7 @@ The EMB-314 Super Tucano is powered by a PT6A-68A turboprop engine, developing 9
 
 #### PT6A-68A/3 turboprop engine
 
-![](https://thaimilitaryandasianregion.files.wordpress.com/2015/11/pt6a41_qld_c95472_with_path_scan.jpg?w=679&h=509)
+![](img/43.jpg)
 
 ||Thermodynamic Power Class* (ESHP***) | Mechanical Power Class* (SHP) | Propeller Speed (Max. RPM) | Height** (Inches) | Width** (Inches) | Length** (Inches)
 |-|-|-|-|-|-|-|
@@ -464,13 +464,13 @@ The fuel capacity is 695l, which gives a range of over 1,500km and endurance of 
 
 #### Performance
 
-![Embraer](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/screenshotatuploadcc_1511270762547.png)
+![Embraer](img/44.png)
 
 Embraer
 
 The EMB-314 can fly at the rate of 24m per second. The maximum and cruise speed of the aircraft are 530km per hour and 593km per hour, respectively. The range and service ceiling of the Super Tucano are 4,820km and 10,670m respectively. Its maximum endurance is six hours and 30 minutes. The aircraft weighs around 3,020kg and its maximum take-off weight is 5,200kg.
 
-![airrecognition.com](https://thaimilitaryandasianregion.files.wordpress.com/2017/11/screenshotatuploadcc_1508666772579.png?w=625&h=220)
+![airrecognition.com](img/45.png)
 
 [airrecognition.com](airrecognition.com)
 
