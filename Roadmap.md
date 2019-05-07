@@ -74,6 +74,8 @@
 - [ ] Weapon Stations: 5 points (two on each wing and one under the fuselage)
   #### Main armed configurations
   [![](https://www.dropbox.com/s/svkzrqe836id31q/principais-confg-arm-tucano-emb314.jpg?raw=1)](https://www.dropbox.com/s/c29xfnnnyczj8z3/principais-confg-arm-tucano-emb314-7000.jpg?raw=1)
+  
+  [More info about this aircraft's weapons](https://thaimilitaryandasianregion.wordpress.com/2015/11/08/embraer-emb-314a-29-super-tucano-brazil/)
 ***
 #### Aircraft schemes
 
