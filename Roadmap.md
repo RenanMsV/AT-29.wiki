@@ -73,7 +73,7 @@
 - [ ] Air-to-surface missiles: 2 × AGM-65; 4 × AGM-114
 - [ ] Weapon Stations: 5 points (two on each wing and one under the fuselage)
   #### Main armed configurations
-  ![](http://www.aereo.jor.br/wp-content/uploads//2013/04/A-29-Super-Tucano-principais-configura%C3%A7%C3%B5es-armadas-recorte-de-imagem-Embraer.jpg)
+  [![](https://www.dropbox.com/s/svkzrqe836id31q/principais-confg-arm-tucano-emb314.jpg?raw=1)](https://www.dropbox.com/s/c29xfnnnyczj8z3/principais-confg-arm-tucano-emb314-7000.jpg?raw=1)
 ***
 #### Aircraft schemes
 
