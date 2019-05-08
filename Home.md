@@ -430,6 +430,8 @@ The two seat AT-29 is fitted with a forward-looking infrared AN/AAQ-22 SAFIRE tu
 
 ![](img/42.jpg)
 
+![](img/42-1.png)
+
 In July 2012, Embraer and Boeing signed a cooperation agreement to add new weapons integration capacity on the A-29 Super Tucano to satisfy the requirements of the US Air Force LAS programme.
 
 #### Navigation
