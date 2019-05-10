@@ -25,6 +25,7 @@
 - [ ] Centre stick
 - [ ] Fuel pump switch
 - [ ] Starter switch
+- [x] Pilots
 - [ ] Others
 ***
 #### 3D Instruments
