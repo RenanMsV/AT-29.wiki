@@ -26,6 +26,7 @@
 - [ ] Fuel pump switch
 - [ ] Starter switch
 - [x] Pilots
+- [x] Mono cockpit option 
 - [ ] Others
 ***
 #### 3D Instruments
@@ -40,6 +41,13 @@
    ![](https://i0.wp.com/www.cavok.com.br/blog/wp-content/uploads/2010/04/super_tucano_cockpit.jpg?fit=389%2C480)
    ![](https://flyawaysimulation.com/images/downloadshots/24093-tim-conrad-a-29b-updatedzip-2-fsx-2015-09-26-21-23-27-30.jpg)
 ***
+#### External Addons / Features
+
+- [ ] Spawnable small propelled enemy plane, which you can interact and destroy using your weapons
+- [ ] Spawnable enemy bases, which you can interact and destroy using your weapons
+- [ ] Spawnable enemy vehicles, which you can interact and destroy using your weapons, even tho, they will fight back, can shut you down!
+- [ ] Spawnable friendlies AT-29 to join your air show. Kinda like [Wing-Man](http://wiki.flightgear.org/Howto:Add_wingmen)
+****
 #### Systems
 - [ ] Fuel system
 - [ ] Extra tanks fuel system
