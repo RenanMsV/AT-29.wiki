@@ -36,10 +36,9 @@
 - [ ] Analogic Chronometer
 - [ ] GPS map
 - [ ] HUD glass plate
-
-   ##### Cockpit instruments layout:
-   ![](https://i0.wp.com/www.cavok.com.br/blog/wp-content/uploads/2010/04/super_tucano_cockpit.jpg?fit=389%2C480)
-   ![](https://flyawaysimulation.com/images/downloadshots/24093-tim-conrad-a-29b-updatedzip-2-fsx-2015-09-26-21-23-27-30.jpg)
+##### Cockpit instruments layout:
+  ![](https://i0.wp.com/www.cavok.com.br/blog/wp-content/uploads/2010/04/super_tucano_cockpit.jpg?fit=389%2C480)
+  ![](https://flyawaysimulation.com/images/downloadshots/24093-tim-conrad-a-29b-updatedzip-2-fsx-2015-09-26-21-23-27-30.jpg)
 ***
 #### External Addons / Features
 
@@ -80,11 +79,13 @@
 - [ ] Pumps: Mk 81; BAFG-120; Mk 82 or M117 (general use); BLG-252 (grenade launcher); Lizard or Griffin (laser guided); JDAM (direct attack joint ammunition); SDB (small diameter pumps); Paveway II (guided by laser / GPS)
 - [ ] Air-to-air missiles: 2 × AIM-9L; MAA-1 (homologated), Python 3 or Python 4
 - [ ] Air-to-surface missiles: 2 × AGM-65; 4 × AGM-114
-- [ ] Weapon Stations: 5 points (two on each wing and one under the fuselage)
-  #### Main armed configurations
-  [![](https://www.dropbox.com/s/svkzrqe836id31q/principais-confg-arm-tucano-emb314.jpg?raw=1)](https://www.dropbox.com/s/c29xfnnnyczj8z3/principais-confg-arm-tucano-emb314-7000.jpg?raw=1)
+- [ ] Weapon Stations: 5 points (two on each wing and one under the fuselage), each can hold up to 3,306.9 lbs (1,500 kg)
+#### Main armed configurations
+[![](https://www.dropbox.com/s/svkzrqe836id31q/principais-confg-arm-tucano-emb314.jpg?raw=1)](https://www.dropbox.com/s/c29xfnnnyczj8z3/principais-confg-arm-tucano-emb314-7000.jpg?raw=1)
   
-  [More info about this aircraft's weapons](https://thaimilitaryandasianregion.wordpress.com/2015/11/08/embraer-emb-314a-29-super-tucano-brazil/)
+[More info about this aircraft's weapons](https://thaimilitaryandasianregion.wordpress.com/2015/11/08/embraer-emb-314a-29-super-tucano-brazil/)
+
+[More info about this aircraft's weapons [2]](https://militaryedge.org/armaments/emb-314-a-29-super-tucano/)
 ***
 #### Aircraft schemes
 
