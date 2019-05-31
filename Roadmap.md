@@ -2,12 +2,19 @@
 ***
 ### Roadmap to the next release
 
-#### Lights
-- [ ] Strobe light
-- [ ] Landing lights
-- [ ] Taxi light
-- [ ] Navigation lights
-- [ ] ALS light effects
+#### Default / ALS Lights
+- [x] Strobe light
+- [x] Landing lights
+- [x] Taxi light
+- [x] Navigation lights
+- [x] ALS light effects
+***
+#### Rembrandt Lights
+- [x] Strobe light
+- [x] Landing lights
+- [x] Taxi light
+- [x] Navigation lights
+- [ ] Rembrandt light effects
 ***
 #### Multiplayer sync
 - [ ] Strobe light
@@ -18,6 +25,11 @@
 - [ ] Canopy
 - [ ] Doors
 - [ ] Callsign / Tail number
+***
+#### Multiplayer crewman
+- [ ] Implement mp passenger view (back seat)
+- [ ] Implement basics mp dual control systems
+- [ ] Implement advanced mp dual control systems
 ***
 #### Cockpit animation
 - [ ] Gear lever
