@@ -32,14 +32,14 @@
 - [ ] Implement advanced mp dual control systems
 ***
 #### Cockpit animation
-- [ ] Gear lever
-- [ ] Throttle lever
-- [ ] Centre stick
-- [ ] Fuel pump switch
-- [ ] Starter switch
+- [x] Gear lever
+- [x] Throttle lever
+- [x] Centre stick
+- [x] Fuel pump switch
+- [x] Starter switch
 - [x] Pilots
 - [x] Mono cockpit option 
-- [ ] Others
+- [x] Others
 ***
 #### 3D Instruments
 - [ ] Analogic attitude indicator
