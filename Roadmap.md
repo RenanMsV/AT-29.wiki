@@ -63,7 +63,7 @@
 - [ ] Fuel system
 - [ ] Extra tanks fuel system
 - [ ] Eject extra fuel tanks in flight
-- [ ] OBOGS (On-board oxygen generator system)
+- [ ] OBOGS (On-board oxygen generator system) - Airplane becomes pressurizated above 7000ft
 - [ ] M3AR Series 6000 V / UHF Radio (secure data transmission and data reception system)
 - [ ] FLIR Star SAFIRE III or BRITE Star DP (electro-optical and infrared vision sensor at the front)
 - [ ] NVG ANVIS-9 (Night vision goggles)
