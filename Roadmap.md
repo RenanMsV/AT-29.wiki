@@ -22,9 +22,10 @@
 - [ ] Taxi light
 - [ ] Navigation lights
 - [ ] Fuselage surfaces
-- [ ] Canopy
+- [x] Canopy
 - [ ] Doors
 - [ ] Callsign / Tail number
+- [ ] Livery
 ***
 #### Multiplayer crewman
 - [ ] Implement mp passenger view (back seat)
@@ -42,10 +43,10 @@
 - [x] Others
 ***
 #### 3D Instruments
-- [ ] Analogic attitude indicator
-- [ ] Analogic horizon indicator
-- [ ] Analogic vertical speed indicator
-- [ ] Analogic Chronometer
+- [x] Analogic attitude indicator
+- [x] Analogic horizon indicator
+- [x] Analogic vertical speed indicator
+- [x] Analogic Clock
 - [ ] GPS map
 - [ ] HUD glass plate
 ##### Cockpit instruments layout:
@@ -60,6 +61,8 @@
 - [ ] Spawnable friendlies AT-29 to join your air show. Kinda like [Wing-Man](http://wiki.flightgear.org/Howto:Add_wingmen)
 ****
 #### Systems
+- [x] Pushback truck
+- [ ] Reverse thrust system
 - [ ] Fuel system
 - [ ] Extra tanks fuel system
 - [ ] Eject extra fuel tanks in flight
@@ -82,7 +85,7 @@
 - [ ] Ejection seat Martin-Baker Mk 10LCX zero / zero
 - [ ] Diving brake
 - [ ] Air conditioning
-- [ ] Searchlight
+- [x] Searchlight
 ***
 #### Weapons
 - [ ] Machine guns: 2 × FN Herstal M3P 12.7 mm (.50 in., Each with two hundred and fifty shots, installed internally on the wings)
