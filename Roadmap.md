@@ -17,11 +17,11 @@
 - [ ] Rembrandt light effects
 ***
 #### Multiplayer sync
-- [ ] Strobe light
-- [ ] Landing lights
-- [ ] Taxi light
-- [ ] Navigation lights
-- [ ] Fuselage surfaces
+- [x] Strobe light
+- [x] Landing lights
+- [x] Taxi light
+- [x] Navigation lights
+- [x] Fuselage surfaces
 - [x] Canopy
 - [ ] Doors
 - [ ] Callsign / Tail number
