@@ -88,7 +88,7 @@
 - [x] Searchlight
 ***
 #### Weapons
-- [ ] Machine guns: 2 × FN Herstal M3P 12.7 mm (.50 in., Each with two hundred and fifty shots, installed internally on the wings)
+- [x] Machine guns: 2 × FN Herstal M3P 12.7 mm (.50 in., Each with two hundred and fifty shots, installed internally on the wings)
 - [ ] Cannons: 1 × 20 GIAT M20A1 cannon pod (under the fuselage)
 - [ ] Rockets: 4x 70mm LM-70/19 rocket launcher pods or 70mm LAU-68 rocket launcher pods
 - [ ] Pumps: Mk 81; BAFG-120; Mk 82 or M117 (general use); BLG-252 (grenade launcher); Lizard or Griffin (laser guided); JDAM (direct attack joint ammunition); SDB (small diameter pumps); Paveway II (guided by laser / GPS)
